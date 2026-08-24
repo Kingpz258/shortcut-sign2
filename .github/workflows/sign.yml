@@ -5,7 +5,7 @@ on:
 
 jobs:
   sign:
-    runs-on: macos-14
+    runs-on: macos-26
     steps:
       - name: Recreate shortcut from embedded data
         run: |
